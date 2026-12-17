@@ -1,64 +1,134 @@
-# 👋 Hi, I'm MD Rayhan Ali
+<!-- Animated Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4D43FF,50:625BFF,100:00C9A7&height=220&section=header&text=MD%20RAYHAN%20ALI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20.NET%20Developer%20%7C%20LiDAR%20Technology&descAlignY=58&descSize=16" width="100%" />
+</p>
 
-### `Software Engineer` · `.NET Developer` · `CAD Engineer` · `LiDAR Enthusiast`
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=625BFF&center=true&vCenter=true&width=850&lines=Software+Engineer+in+Japan;C%23+%2F+.NET+Application+Developer;CAD+%26+Engineering+Technology;LiDAR+%2F+3D+Point+Cloud+Enthusiast;Building+Engineering+Software+Solutions" alt="Typing Animation" />
+</p>
 
-🇧🇩 From Bangladesh · 🇯🇵 Based in Japan
+<p align="center">
+  🇧🇩 From Bangladesh &nbsp;·&nbsp; 🇯🇵 Based in Japan
+</p>
 
-I build **software that connects engineering, automation and technology**.
-
-My work sits at the intersection of **C#/.NET, CAD, LiDAR, surveying technology and modern web development**. I enjoy turning real-world engineering problems into practical software solutions.
-
----
-
-## ⚡ About Me
-
-```text
-┌──────────────────────────────────────────────────────┐
-│                 R A Y H A N   A L I                  │
-├──────────────────────────────────────────────────────┤
-│  💻 Software Engineering                             │
-│  ⚙️  C# / .NET / WinForms                            │
-│  📐 CAD & Engineering Technology                     │
-│  📡 LiDAR / Point Cloud / Surveying                  │
-│  🌐 Web Development                                   │
-│  🗄️ SQL Server / Database                            │
-│  🇯🇵 Working & Building in Japan                     │
-└──────────────────────────────────────────────────────┘
-```
-
-* 💻 Building desktop and web applications with **C# and .NET**
-* 📡 Exploring **LiDAR, point clouds and surveying technology**
-* 📐 Combining **CAD engineering with software development**
-* 🗄️ Working with **SQL Server and data-driven applications**
-* 🌐 Creating modern websites and digital products
-* 🧩 Interested in automation, developer tools and engineering software
-* 🇯🇵 Working in Japan and continuously improving my technical skills
+<p align="center">
+  <a href="https://rayhanengr.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-4D43FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/rayhanengr">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/rayhanengr/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 👋 About Me
 
-### 💻 Programming & Frameworks
+I am **MD RAYHAN ALI**, a Software Engineer based in Tokyo, Japan.
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+I build software that connects **engineering, automation, measurement technology, and modern software development**.
 
-### 🗄️ Database & Development Tools
+My work combines C#/.NET development, CAD engineering, LiDAR technology, 3D point cloud processing, surveying systems, and web development.
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge\&logo=visualstudio\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
+I currently work at **Nexus Solutions Co., Ltd.** in Japan, where I work on engineering-focused software and LiDAR measurement solutions.
 
-### 📐 Engineering & Spatial Technology
+Alongside my professional career, I am pursuing my bachelor's degree in **IT and Information Systems at Tokyo Online University (東京通信大学)**.
 
-![CAD](https://img.shields.io/badge/CAD-Engineering-0A66C2?style=for-the-badge)
-![LiDAR](https://img.shields.io/badge/LiDAR-Point_Cloud-4C52D9?style=for-the-badge)
-![Surveying](https://img.shields.io/badge/Surveying-Technology-2B2F92?style=for-the-badge)
+### 💻 What I Do
+
+- Build desktop applications using C# and .NET.
+- Develop engineering and measurement software.
+- Work with LiDAR sensors, SDKs, and point cloud data.
+- Combine CAD engineering with software development.
+- Develop web applications and responsive interfaces.
+- Work with SQL Server and database-driven applications.
+- Explore automation and practical engineering solutions.
+
+---
+
+## 🎓 Education & Academic Background
+
+### Tokyo Online University (東京通信大学)
+- Faculty: Information Management (情報マネジメント学部)
+- Course: IT and Information Systems (IT・情報システムコース)
+- Status: Regular Student – Third-Year Transfer (正科生・3年次編入学)
+- Expected Graduation: September 2028
+- Japan
+
+### CAD製図専門学校
+- Department: CADIT科
+- Field: CAD and Information Technology
+- Completed: 2021
+- Japan
+
+### Kyushu Eisu Gakkan
+- Japanese Language Education
+- Duration: 2 Years and 4 Months
+- Completed: 2019
+- Fukuoka, Japan
+
+### Other Academic Background
+- Bachelor of Business Administration (BBA) – Management, Bangladesh
+- Microsoft Office Course – Shahin Technical Training Center, Dhaka, Bangladesh
+- Bangladesh Technical Education Board (BTEB)
+- Microsoft Office Course Completion: 2012
+
+---
+
+## 🏅 Certifications & Examination Results
+
+| Qualification | Result |
+|---|---|
+| Japanese Language Proficiency Test | JLPT N2 |
+| English Language Proficiency | CEFR C1 Certificate |
+| EJU – Japanese Language | 236/400 |
+| EJU – Japanese Writing | 25/50 |
+| EJU – Chemistry | 49/100 |
+| EJU – Biology | 46/100 |
+| EJU – Mathematics Course 2 | 90/200 |
+
+### EJU – 2018
+
+**Examination for Japanese University Admission for International Students**
+
+- Examination Date: June 17, 2018
+- Issuing Organization: Japan Student Services Organization (JASSO)
+- Japanese Listening & Listening-Reading: 122/200
+- Japanese Reading: 114/200
+- Japanese Total: 236/400
+- Japanese Writing: 25/50
+- Chemistry: 49/100
+- Biology: 46/100
+- Mathematics Course 2: 90/200
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming & Frameworks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,php,js,html,css&theme=light" />
+</p>
+
+### Database & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,visualstudio,vscode&theme=light" />
+</p>
+
+### Engineering & Spatial Technology
+
+<p>
+  <img src="https://img.shields.io/badge/CAD-Engineering-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LiDAR-Point%20Cloud-625BFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Surveying-Technology-247A65?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Livox-SDK-303F9F?style=for-the-badge" />
+</p>
 
 ---
 
@@ -66,115 +136,98 @@ My work sits at the intersection of **C#/.NET, CAD, LiDAR, surveying technology 
 
 ### 📡 Nexus LiDAR Accuracy Verifier
 
-A desktop engineering application focused on **LiDAR accuracy verification and measurement workflows**.
+I work on engineering software focused on LiDAR accuracy verification, coordinate calculations, and measurement workflows.
 
-**Built with:**
+**Technologies:** `C#` · `.NET` · `WinForms` · `Livox SDK` · `LiDAR` · `Point Cloud`
 
-`C#` · `.NET` · `WinForms` · `Livox SDK` · `LiDAR` · `Point Cloud`
+### 📏 Nexus LiDAR Measurement System
 
----
+I work with LiDAR-based measurement applications and engineering software solutions.
+
+**Technologies:** `C#` · `.NET` · `LiDAR` · `3D Point Clouds` · `Measurement`
 
 ### 🧰 Nexus Text Extractor
 
-A productivity-focused software concept for extracting and processing text efficiently from documents and digital sources.
+I work on productivity-focused software concepts for extracting and processing text efficiently.
 
-**Focus:**
-
-`C#` · `.NET` · `Desktop Automation` · `Text Processing`
-
----
+**Technologies:** `C#` · `.NET` · `Desktop Automation` · `Text Processing`
 
 ### 🏗️ Nexus Tunnel Jumbo Master
 
-A visualization and workflow concept focused on **tunnel construction, shotcrete and cleaning operations**.
+I work around engineering software and visualization concepts for tunnel construction workflows and technical operations.
 
-**Focus:**
+**Focus:** `Engineering` · `Tunnel Construction` · `Visualization` · `Software`
 
-`Engineering` · `Tunnel Construction` · `Visualization` · `Software`
+### 🌐 Rayniverse
 
----
+I use Rayniverse as my linked digital brand and technology blog, where I share my interests in software engineering, web development, and technology.
 
-### 🌐 Rayhanverse
-
-My personal digital space where I combine:
-
-**Engineering × Software × Creativity**
-
-> Building useful things, one idea at a time.
+**Website:** https://www.rayniverse.com/
 
 ---
 
-## 🧠 What I'm Currently Exploring
+## 🧠 Current Learning & Development
+
+I continuously improve my technical knowledge and explore new technologies.
 
 ```text
-C# / .NET
-████████████████████████████████████████ 95%
+C# / .NET Development
+████████████████████████████████████████
 
-LiDAR & Point Cloud
-██████████████████████████████████░░░░░ 85%
+LiDAR & Point Cloud Technology
+██████████████████████████████████
 
-CAD Engineering
-████████████████████████████████████░░░ 90%
+CAD & Engineering Technology
+████████████████████████████████████
 
-SQL Server
-████████████████████████████████████░░░ 90%
+SQL Server & Database Development
+████████████████████████████████████
 
-JavaScript
-██████████████████████████████████░░░░░ 85%
+JavaScript & Web Development
+██████████████████████████████████
 
-HTML / CSS
-███████████████████████████████████████ 95%
+Software Architecture & Automation
+████████████████████████████████
 ```
 
 ---
 
-## 🎯 Current Direction
-
-I'm particularly interested in building software around:
+## 🎯 My Technical Interests
 
 **Engineering Technology**
-
-→ CAD
-→ LiDAR
-→ Point Clouds
-→ Surveying
-→ Measurement Systems
-→ Automation
+- CAD and Technical Drawing
+- LiDAR and 3D Point Clouds
+- Surveying and Measurement Systems
+- Tunnel Construction Technology
+- Engineering Automation
 
 **Software Engineering**
-
-→ C# / .NET
-→ Desktop Applications
-→ Web Applications
-→ Database Systems
-→ Developer Tools
-
----
-
-## 🌏 Japan × Engineering × Technology
-
-Living and working in Japan has given me the opportunity to work around a unique combination of:
-
-**Japanese Engineering + Software Development + Digital Technology**
-
-I'm interested in creating solutions that make technical workflows **faster, simpler and more reliable**.
+- C# and .NET
+- Desktop Application Development
+- Web Application Development
+- Database Systems
+- Software Architecture
+- Developer Tools
 
 ---
 
-## 📊 GitHub
+## 🇯🇵 Japan × Engineering × Technology
+
+Living and working in Japan gives me the opportunity to work in an environment where engineering, precision, and technology are closely connected.
+
+I am interested in combining **Japanese engineering practices, software development, and digital technology** to build practical solutions for real-world problems.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RayhanEngr&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RayhanEngr&theme=transparent&hide_border=true" />
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rayhanengr&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rayhanengr&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayhanEngr&layout=compact&theme=transparent&hide_border=true" />
-
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayhanengr&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
 ---
@@ -182,41 +235,41 @@ I'm interested in creating solutions that make technical workflows **faster, sim
 ## 🐍 Contribution Journey
 
 <p align="center">
-
-<img src="https://raw.githubusercontent.com/RayhanEngr/RayhanEngr/output/github-contribution-grid-snake.svg" />
-
+  <img src="https://raw.githubusercontent.com/rayhanengr/rayhanengr/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 </p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, engineers and technology enthusiasts.
+I am always interested in connecting with software developers, engineers, technology enthusiasts, and people working on innovative projects.
 
 <p align="center">
-
-<a href="https://github.com/RayhanEngr">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://rayniverse.com">
-<img src="https://img.shields.io/badge/Website-Rayhanverse-4C52D9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/rayhanengr">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/rayhanengr/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://rayhanengr.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-4D43FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.rayniverse.com/">
+    <img src="https://img.shields.io/badge/Rayniverse-625BFF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4D43FF,50:625BFF,100:00C9A7&height=120&section=footer" width="100%" />
+</p>
 
-### 💡 Engineering problems → Software solutions
-
-**Made with ❤️ from Japan 🇯🇵**
-
-⭐ If you find something useful here, consider giving the repository a star.
-
+<p align="center">
+  <b>Engineering Problems → Software Solutions</b>
+  <br />
+  <br />
+  Made with ❤️ in Japan 🇯🇵
+  <br />
+  <sub>© 2026 MD RAYHAN ALI. All Rights Reserved.</sub>
 </p>
